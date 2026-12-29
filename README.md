@@ -9,6 +9,18 @@ React 19 + TypeScript + Vite frontend for the **Interactive 2D Room Floor Plan**
 
 The backend lives in [`../bhm-be-go`](../bhm-be-go). Architecture and the scope amendment are in the workspace [`docs/`](../docs/) folder; start with [floor-plan-feature.md](../docs/floor-plan-feature.md).
 
+## Related repositories
+
+This project is developed as three sibling folders; clone them side by side so the `../docs/` links work:
+
+| Folder | Repository | Purpose |
+| --- | --- | --- |
+| `bhm-fe-react` | <https://github.com/jacobuscalvin/boarding-house-management-fe> | This React frontend |
+| `bhm-be-go` | <https://github.com/jacobuscalvin/boarding-house-management-be> | Go backend |
+| `docs` | <https://github.com/jacobuscalvin/boarding-house-management-docs> | Architecture, API, database, and roadmap documents |
+
+If the docs folder is missing: `git clone https://github.com/jacobuscalvin/boarding-house-management-docs.git ../docs`. Working agreements for contributors and AI agents are in [AGENTS.md](AGENTS.md).
+
 ## Run locally
 
 Requirements: Node.js 20+ (tested with Node 24) and npm. Start PostgreSQL and the backend API first (by default the Vite proxy forwards `/api` to `http://127.0.0.1:8080`).
